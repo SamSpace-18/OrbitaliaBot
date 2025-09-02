@@ -1,0 +1,7 @@
+Consolidate bot logic and application handling into a single file
+
+Move the ApplicationModal, EvaluationSystem, RoleManager, and BotUtils classes from their respective modules into main.py.
+
+Replit-Commit-Author: Agent
+Replit-Commit-Session-Id: 95e8b82e-027f-419e-905e-b6837e22783b
+Replit-Commit-Checkpoint-Type: full_checkpoint
